@@ -1,0 +1,14 @@
+{
+  "members": 16,
+  "error_draws": 200,
+  "log_z_error_sd": 0.5,
+  "tv_with_exact_log_z": 3.39e-17,
+  "tv_narrow": 0.1892,
+  "tv_medium": 0.1239,
+  "tv_wide": 0.0564,
+  "modes_per_member_narrow": 1.01,
+  "modes_per_member_medium": 3.36,
+  "modes_per_member_wide": 9.09,
+  "lowest_mode_ratio_narrow": 0.382,
+  "lowest_mode_ratio_wide": 0.778
+}
